@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Film studio</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="film">
+    <h1 id="filmTitle" dir="auto"></h1>
+    <p id="filmMeta"></p>
+    <p id="saveState" class="savestate"></p>
+  </div>
+  <div id="progress" aria-label="One light per scene. A light turns on when every spoken line of its scene has a cut."></div>
+  <div class="actions">
+    <select id="themePick" class="themepick" title="The colours of the editor. The film itself does not change."></select>
+    <span id="jobChip" class="jobchip" hidden></span>
+    <a id="lastRender" class="watch" target="_blank" hidden>Watch the last render</a>
+    <button id="btnDraft" class="btn">Render a draft</button>
+    <button id="btnFinal" class="btn solid">Render the final</button>
+  </div>
+</header>
+
+<main class="work">
+  <section id="script" class="pane script" dir="rtl" aria-label="Script"></section>
+  <section id="stage" class="pane stage" aria-label="Viewer"></section>
+  <aside id="side" class="pane side" aria-label="Clips, AI moments, inbox and rulings"></aside>
+</main>
+
+<section id="timeline" class="timeline" aria-label="Timeline"></section>
+
+<footer class="ask">
+  <span class="askwho">Ask Claude</span>
+  <span id="askAbout" class="askabout"></span>
+  <input id="askText" type="text" placeholder="Tighten this cut, write a prompt for this line, make the name tag…" autocomplete="off">
+  <button id="askSend" class="btn">Put it in the inbox</button>
+  <span class="askhint">Claude reads the inbox when you tell it to in the chat.</span>
+</footer>
+
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

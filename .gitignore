@@ -1,0 +1,19 @@
+# Your own work and media stay on your Mac. Git never holds them.
+.venv/
+bin/
+raw/
+sounds/
+images/
+generated/
+proxies/
+thumbs/
+sdr/
+renders/
+exports/
+models/
+assets/
+project/
+.secrets/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,19 @@
+<!doctype html>
+<!-- The render page for one text box: 1920x1080, transparent. Chrome photographs it (studio/textpng.py). -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Jakarta";src:url(fonts/PlusJakartaSans-Variable-latin.woff2) format("woff2");font-weight:300 800}
+@font-face{font-family:"PlexHeb";src:url(fonts/IBMPlexSansHebrew-Regular.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"PlexHeb";src:url(fonts/IBMPlexSansHebrew-Medium.woff2) format("woff2");font-weight:500}
+@font-face{font-family:"PlexHeb";src:url(fonts/IBMPlexSansHebrew-SemiBold.woff2) format("woff2");font-weight:600}
+@font-face{font-family:"PlexHeb";src:url(fonts/IBMPlexSansHebrew-Bold.woff2) format("woff2");font-weight:700 800}
+html,body{margin:0;background:transparent;overflow:hidden}
+.texts{position:absolute;left:0;top:0;width:1920px;height:1080px;container-type:size}
+</style></head>
+<body><div class="texts" id="texts"></div>
+<script type="module">
+import { textEl } from './js/textbox.js';
+const item = JSON.parse(decodeURIComponent(location.hash.slice(1)));
+document.getElementById('texts').append(textEl(item));
+await document.fonts.ready;
+</script></body></html>
